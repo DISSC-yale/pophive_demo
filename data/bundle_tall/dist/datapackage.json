@@ -99,8 +99,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-22 02:11:20.894394",
-      "last_modified": "2026-11-22 02:11:20.894394",
+      "created": "2026-11-29 02:11:22.676728",
+      "last_modified": "2026-11-29 02:11:22.676728",
       "vintage": {},
       "row_count": 22709,
       "entity_count": 55,
@@ -703,14 +703,15 @@
       "sha512": "8280577ee91f6e7496efc90082e73d5c0596399a74a1d3132d2713f8f32fe450c86663650c9f017fd77f9614a26a72630928fc3a82cf721dc22b9fb575bc57f8"
     },
     {
-      "bytes": 791743,
+      "bytes": 795225,
       "encoding": "windows-1252",
-      "md5": "97a767470984da6dc66c97b485353c54",
+      "md5": "07c23a9129dc240fd955c008fdb2621e",
       "format": "parquet",
       "name": "rsv",
       "filename": "rsv.parquet",
       "versions": {
         "hash": [
+          "874770914b2de3ea5f97db22804d9de380f7f8f5",
           "a340031f8667ad9070f29a5c864ffa82cfa39e16",
           "eebbd935eac57b5acb1ddec5424bbc6ee6447d38",
           "f5a392c4c1de46662ffe6d99593b2b15d66b6cb8",
@@ -813,6 +814,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "Micah <micah.iserman@gmail.com>",
           "Micah <micah.iserman@gmail.com>",
           "GitHub Actions <actions@github.com>",
@@ -821,6 +823,7 @@
           "Micah <micah.iserman@gmail.com>"
         ],
         "date": [
+          "Sun Nov 22 02:11:22 2026 +0000",
           "Sun Nov 15 02:11:46 2026 +0000",
           "Sun Nov 8 02:10:46 2026 +0000",
           "Sun Nov 1 02:10:57 2026 +0000",
@@ -923,6 +926,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "corrects rsv bundle",
           "rebuilds for data format info",
           "scheduled data build",
@@ -941,83 +945,83 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-22 02:11:20.931395",
-      "last_modified": "2026-11-22 02:11:20.931395",
+      "created": "2026-11-29 02:11:22.77373",
+      "last_modified": "2026-11-29 02:11:22.77373",
       "vintage": {},
-      "row_count": 59883,
+      "row_count": 59987,
       "entity_count": 56,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 59827,
+            "duplicates": 59931,
             "info": [],
-            "time_range": [131, 553],
+            "time_range": [131, 554],
             "type": "string",
-            "missing": 718,
+            "missing": 720,
             "table": {
               "0": 262,
-              "01": 1175,
-              "02": 1134,
-              "04": 1112,
-              "05": 1138,
-              "06": 1198,
-              "08": 1186,
-              "09": 1112,
-              "10": 1149,
-              "11": 1104,
-              "12": 1193,
-              "13": 1180,
-              "15": 1133,
-              "16": 1198,
-              "17": 1176,
-              "18": 1174,
-              "19": 1157,
-              "20": 1176,
-              "21": 1191,
-              "22": 1107,
-              "23": 1171,
-              "24": 1157,
-              "25": 1157,
-              "26": 1191,
-              "27": 1172,
-              "28": 1103,
-              "29": 1134,
-              "30": 1053,
-              "31": 1124,
-              "32": 1142,
-              "33": 1166,
-              "34": 1176,
-              "35": 1107,
-              "36": 1124,
-              "37": 1173,
-              "38": 980,
-              "39": 1157,
-              "40": 1171,
-              "41": 1151,
-              "42": 1176,
-              "44": 1079,
-              "45": 1102,
-              "46": 1138,
-              "47": 1131,
-              "48": 1198,
-              "49": 1169,
-              "50": 1146,
-              "51": 1157,
+              "01": 1177,
+              "02": 1136,
+              "04": 1114,
+              "05": 1140,
+              "06": 1200,
+              "08": 1188,
+              "09": 1114,
+              "10": 1151,
+              "11": 1106,
+              "12": 1195,
+              "13": 1182,
+              "15": 1135,
+              "16": 1200,
+              "17": 1178,
+              "18": 1176,
+              "19": 1159,
+              "20": 1178,
+              "21": 1193,
+              "22": 1109,
+              "23": 1173,
+              "24": 1159,
+              "25": 1159,
+              "26": 1193,
+              "27": 1174,
+              "28": 1105,
+              "29": 1136,
+              "30": 1055,
+              "31": 1126,
+              "32": 1144,
+              "33": 1168,
+              "34": 1178,
+              "35": 1109,
+              "36": 1126,
+              "37": 1175,
+              "38": 982,
+              "39": 1159,
+              "40": 1173,
+              "41": 1153,
+              "42": 1178,
+              "44": 1081,
+              "45": 1104,
+              "46": 1140,
+              "47": 1133,
+              "48": 1200,
+              "49": 1171,
+              "50": 1148,
+              "51": 1159,
               "52": 131,
-              "53": 1122,
-              "54": 1140,
-              "55": 1176,
-              "56": 1108,
+              "53": 1124,
+              "54": 1142,
+              "55": 1178,
+              "56": 1110,
               "66": 66,
               "72": 262
             }
           },
           {
             "name": "time",
-            "duplicates": 59306,
+            "duplicates": 59409,
             "info": [],
-            "time_range": [131, 553],
+            "time_range": [131, 554],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1597,12 +1601,13 @@
               "2026-10-25": 104,
               "2026-11-01": 104,
               "2026-11-08": 104,
-              "2026-11-15": 104
+              "2026-11-15": 104,
+              "2026-11-22": 104
             }
           },
           {
             "name": "measure",
-            "duplicates": 59878,
+            "duplicates": 59982,
             "info": {
               "levels": {
                 "epic_all_encounters": {
@@ -1708,12 +1713,12 @@
                   },
                   "time_range": [
                     0,
-                    671
+                    672
                   ],
                   "type": "float",
                   "missing": 0,
-                  "mean": 50.630921,
-                  "sd": 136.05088,
+                  "mean": 50.793207,
+                  "sd": 136.019897,
                   "min": 0,
                   "max": 1690.800386
                 },
@@ -1752,12 +1757,12 @@
                   },
                   "time_range": [
                     0,
-                    671
+                    672
                   ],
                   "type": "float",
                   "missing": 0,
-                  "mean": 527.379611,
-                  "sd": 872.072751,
+                  "mean": 527.653756,
+                  "sd": 871.488722,
                   "min": 0,
                   "max": 12136.048552
                 },
@@ -1808,14 +1813,14 @@
               },
               "id": "measure"
             },
-            "time_range": [131, 553],
+            "time_range": [131, 554],
             "type": "string",
             "missing": 0,
             "table": {
               "epic_all_encounters": 7074,
               "epic_rsv": 6943,
-              "gtrends_rsv": 18668,
-              "gtrends_rsv_vaccine": 18668,
+              "gtrends_rsv": 18720,
+              "gtrends_rsv_vaccine": 18720,
               "wastewater_rsv": 8530
             }
           },
@@ -1826,11 +1831,11 @@
               "measure_column": "measure",
               "id": "value"
             },
-            "time_range": [131, 553],
+            "time_range": [131, 554],
             "type": "float",
             "missing": 0,
-            "mean": 4408.741926,
-            "sd": 45359.589701,
+            "mean": 4401.854112,
+            "sd": 45320.555066,
             "min": 0,
             "max": 1134128
           },
@@ -1841,17 +1846,17 @@
               "measure_column": "measure",
               "id": "value_scaled"
             },
-            "time_range": [131, 553],
+            "time_range": [131, 554],
             "type": "float",
             "missing": 0,
-            "mean": 4.21645,
-            "sd": 8.979667,
+            "mean": 4.22242,
+            "sd": 8.973626,
             "min": 0,
             "max": 100
           }
         ]
       },
-      "sha512": "c845b73348a66ca4f643b516f2fc1271e6c9e372e7952aeecd6f8fcb171d780be3a89f7d722b882dec07b3025a3c9aa72cfc8c406c643b233adbe5aea81242fb"
+      "sha512": "d7099ea9eeeb8e6f35a7ffdfe7ecde827ec5392d69b96fdd59408f4c1e855bfe7ff80e3a7f0e720a30e93304f3e469e4e976f8f2ec9feb1525684fec82fc3461"
     }
   ],
   "measure_info": {
@@ -1960,12 +1965,12 @@
           },
           "time_range": [
             0,
-            671
+            672
           ],
           "type": "float",
           "missing": 0,
-          "mean": 50.630921,
-          "sd": 136.05088,
+          "mean": 50.793207,
+          "sd": 136.019897,
           "min": 0,
           "max": 1690.800386
         },
@@ -2004,12 +2009,12 @@
           },
           "time_range": [
             0,
-            671
+            672
           ],
           "type": "float",
           "missing": 0,
-          "mean": 527.379611,
-          "sd": 872.072751,
+          "mean": 527.653756,
+          "sd": 871.488722,
           "min": 0,
           "max": 12136.048552
         },
@@ -2210,7 +2215,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-11-15",
+          "added_levels": "2026-11-22",
           "dropped_levels": []
         },
         "measure": {
