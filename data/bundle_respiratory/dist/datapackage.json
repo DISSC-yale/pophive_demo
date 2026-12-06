@@ -9,14 +9,15 @@
   },
   "resources": [
     {
-      "bytes": 799086,
+      "bytes": 799537,
       "encoding": "windows-1252",
-      "md5": "da38bd499a3189371ae6057d156cfe39",
+      "md5": "b5d83f8645808f775d3906c2844d7414",
       "format": "parquet",
       "name": "data",
       "filename": "data.parquet",
       "versions": {
         "hash": [
+          "dbecea22b4b438730ae504ca24367b45296508c3",
           "874770914b2de3ea5f97db22804d9de380f7f8f5",
           "a340031f8667ad9070f29a5c864ffa82cfa39e16",
           "eebbd935eac57b5acb1ddec5424bbc6ee6447d38",
@@ -186,6 +187,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "Micah <micah.iserman@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -259,6 +261,7 @@
           "Micah <micah.iserman@gmail.com>"
         ],
         "date": [
+          "Sun Nov 29 02:11:24 2026 +0000",
           "Sun Nov 22 02:11:22 2026 +0000",
           "Sun Nov 15 02:11:46 2026 +0000",
           "Sun Nov 8 02:10:46 2026 +0000",
@@ -428,6 +431,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "rebuilds for data format info",
           "scheduled data build",
           "scheduled data build",
@@ -511,83 +515,83 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-29 02:11:22.092714",
-      "last_modified": "2026-11-29 02:11:22.092714",
+      "created": "2026-12-06 02:11:11.419163",
+      "last_modified": "2026-12-06 02:11:11.419163",
       "vintage": "2025-07-14",
-      "row_count": 30367,
+      "row_count": 30419,
       "entity_count": 56,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 30311,
+            "duplicates": 30363,
             "info": [],
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "string",
-            "missing": 360,
+            "missing": 361,
             "table": {
               "0": 131,
-              "01": 558,
-              "02": 565,
-              "04": 586,
-              "05": 564,
-              "06": 587,
-              "08": 587,
-              "09": 569,
-              "10": 573,
-              "11": 566,
-              "12": 587,
-              "13": 572,
-              "15": 569,
-              "16": 587,
-              "17": 587,
-              "18": 569,
-              "19": 569,
-              "20": 569,
-              "21": 579,
-              "22": 568,
-              "23": 580,
-              "24": 566,
-              "25": 587,
-              "26": 587,
-              "27": 572,
-              "28": 556,
-              "29": 587,
-              "30": 587,
-              "31": 587,
-              "32": 570,
-              "33": 567,
-              "34": 568,
-              "35": 569,
-              "36": 587,
-              "37": 586,
-              "38": 553,
-              "39": 587,
-              "40": 587,
-              "41": 587,
-              "42": 582,
-              "44": 568,
-              "45": 586,
-              "46": 565,
-              "47": 587,
-              "48": 587,
-              "49": 587,
-              "50": 569,
-              "51": 587,
+              "01": 559,
+              "02": 566,
+              "04": 587,
+              "05": 565,
+              "06": 588,
+              "08": 588,
+              "09": 570,
+              "10": 574,
+              "11": 567,
+              "12": 588,
+              "13": 573,
+              "15": 570,
+              "16": 588,
+              "17": 588,
+              "18": 570,
+              "19": 570,
+              "20": 570,
+              "21": 580,
+              "22": 569,
+              "23": 581,
+              "24": 567,
+              "25": 588,
+              "26": 588,
+              "27": 573,
+              "28": 557,
+              "29": 588,
+              "30": 588,
+              "31": 588,
+              "32": 571,
+              "33": 568,
+              "34": 569,
+              "35": 570,
+              "36": 588,
+              "37": 587,
+              "38": 554,
+              "39": 588,
+              "40": 588,
+              "41": 588,
+              "42": 583,
+              "44": 569,
+              "45": 587,
+              "46": 566,
+              "47": 588,
+              "48": 588,
+              "49": 588,
+              "50": 570,
+              "51": 588,
               "52": 131,
-              "53": 587,
-              "54": 587,
-              "55": 587,
-              "56": 559,
+              "53": 588,
+              "54": 588,
+              "55": 588,
+              "56": 560,
               "66": 195,
               "72": 131
             }
           },
           {
             "name": "time",
-            "duplicates": 29780,
+            "duplicates": 29831,
             "info": [],
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1177,12 +1181,13 @@
               "2026-11-01": 52,
               "2026-11-08": 52,
               "2026-11-15": 52,
-              "2026-11-22": 52
+              "2026-11-22": 52,
+              "2026-11-29": 52
             }
           },
           {
             "name": "epic_all_encounters",
-            "duplicates": 24441,
+            "duplicates": 24493,
             "info": {
               "full_name": "n_all_encounters",
               "measure": "n_all_encounters",
@@ -1202,7 +1207,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23293,
+            "missing": 23345,
             "mean": 34904.065592,
             "sd": 127907.45493,
             "min": 5,
@@ -1210,7 +1215,7 @@
           },
           {
             "name": "epic_covid",
-            "duplicates": 29132,
+            "duplicates": 29184,
             "info": {
               "full_name": "n_covid",
               "measure": "n_covid",
@@ -1232,7 +1237,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23293,
+            "missing": 23345,
             "mean": 464.308595,
             "sd": 2037.599899,
             "min": 5,
@@ -1240,7 +1245,7 @@
           },
           {
             "name": "epic_flu",
-            "duplicates": 29121,
+            "duplicates": 29173,
             "info": {
               "full_name": "n_flu",
               "measure": "n_flu",
@@ -1262,7 +1267,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23293,
+            "missing": 23345,
             "mean": 517.513429,
             "sd": 3609.520812,
             "min": 5,
@@ -1270,7 +1275,7 @@
           },
           {
             "name": "epic_rsv",
-            "duplicates": 29839,
+            "duplicates": 29891,
             "info": {
               "full_name": "n_rsv",
               "measure": "n_rsv",
@@ -1292,7 +1297,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23424,
+            "missing": 23476,
             "mean": 86.671756,
             "sd": 528.144274,
             "min": 5,
@@ -1330,11 +1335,11 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "float",
             "missing": 11647,
-            "mean": 93.937151,
-            "sd": 172.719835,
+            "mean": 94.197637,
+            "sd": 172.554813,
             "min": 0,
             "max": 1690.800386
           },
@@ -1370,11 +1375,11 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "float",
             "missing": 11647,
-            "mean": 49.799846,
-            "sd": 59.55138,
+            "mean": 49.870361,
+            "sd": 59.485657,
             "min": 0,
             "max": 1817.846215
           },
@@ -1410,11 +1415,11 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "float",
             "missing": 11647,
-            "mean": 622.475041,
-            "sd": 226.196067,
+            "mean": 622.12826,
+            "sd": 226.054441,
             "min": 0,
             "max": 4623.25293
           },
@@ -1450,17 +1455,17 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [131, 557],
+            "time_range": [131, 558],
             "type": "float",
             "missing": 11647,
-            "mean": 787.882965,
-            "sd": 1075.713329,
+            "mean": 787.964741,
+            "sd": 1074.268892,
             "min": 0,
             "max": 12136.048552
           },
           {
             "name": "wastewater_covid",
-            "duplicates": 19820,
+            "duplicates": 19872,
             "info": {
               "full_name": "wastewater_covid",
               "measure": "wastewater_covid",
@@ -1491,9 +1496,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 586],
+            "time_range": [527, 587],
             "type": "float",
-            "missing": 19391,
+            "missing": 19443,
             "mean": 5.974046,
             "sd": 5.468893,
             "min": 0.03373,
@@ -1501,7 +1506,7 @@
           },
           {
             "name": "wastewater_flua",
-            "duplicates": 26409,
+            "duplicates": 26461,
             "info": {
               "full_name": "wastewater_flua",
               "measure": "wastewater_flua",
@@ -1531,9 +1536,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 586],
+            "time_range": [527, 587],
             "type": "float",
-            "missing": 21806,
+            "missing": 21858,
             "mean": 4.112051,
             "sd": 16.495898,
             "min": 0.088399,
@@ -1541,7 +1546,7 @@
           },
           {
             "name": "wastewater_rsv",
-            "duplicates": 26327,
+            "duplicates": 26379,
             "info": {
               "full_name": "wastewater_rsv",
               "measure": "wastewater_rsv",
@@ -1571,9 +1576,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 573],
+            "time_range": [527, 574],
             "type": "float",
-            "missing": 21837,
+            "missing": 21889,
             "mean": 3.895436,
             "sd": 31.085378,
             "min": 0.042245,
@@ -1755,12 +1760,12 @@
           },
           "time_range": [
             0,
-            672
+            673
           ],
           "type": "float",
           "missing": 0,
-          "mean": 50.793207,
-          "sd": 136.019897,
+          "mean": 50.996737,
+          "sd": 136.023904,
           "min": 0,
           "max": 1690.800386
         },
@@ -1799,12 +1804,12 @@
           },
           "time_range": [
             0,
-            672
+            673
           ],
           "type": "float",
           "missing": 0,
-          "mean": 34.895617,
-          "sd": 57.320648,
+          "mean": 34.955498,
+          "sd": 57.300156,
           "min": 0,
           "max": 1817.846215
         },
@@ -1843,12 +1848,12 @@
           },
           "time_range": [
             0,
-            672
+            673
           ],
           "type": "float",
           "missing": 0,
-          "mean": 636.858469,
-          "sd": 278.309692,
+          "mean": 636.651389,
+          "sd": 278.188141,
           "min": 0,
           "max": 4623.25293
         },
@@ -1887,12 +1892,12 @@
           },
           "time_range": [
             0,
-            672
+            673
           ],
           "type": "float",
           "missing": 0,
-          "mean": 527.653756,
-          "sd": 871.488722,
+          "mean": 528.083653,
+          "sd": 870.943404,
           "min": 0,
           "max": 12136.048552
         },
@@ -2030,7 +2035,7 @@
           "max": 2232.014295
         }
       },
-      "sha512": "f2bde9e4ef8fd143885d1bbb4b86afdd4abf02d5853dae165f3fda1f4edd5e78afbc826184f3785e37c08344b490a6d3293042b68135452b44bb9b26cf55b16b"
+      "sha512": "a730c6745828860b0bea88dd0680e431f34ad47c67efb008c43ccd3a7a7669115cb46d22ac2efd124a1b71085270dcdd39d8c2bb1a06d58cac07311ce3ea4251"
     }
   ],
   "measure_info": {
@@ -2067,7 +2072,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-11-22",
+          "added_levels": "2026-11-29",
           "dropped_levels": []
         },
         "epic_all_encounters": {
