@@ -9,14 +9,15 @@
   },
   "resources": [
     {
-      "bytes": 799537,
+      "bytes": 799350,
       "encoding": "windows-1252",
-      "md5": "b5d83f8645808f775d3906c2844d7414",
+      "md5": "0b359e775d6a491efd9efabf324904eb",
       "format": "parquet",
       "name": "data",
       "filename": "data.parquet",
       "versions": {
         "hash": [
+          "0c4131c7ef9a8699e5dd69564ca481cb4cf1dad2",
           "dbecea22b4b438730ae504ca24367b45296508c3",
           "874770914b2de3ea5f97db22804d9de380f7f8f5",
           "a340031f8667ad9070f29a5c864ffa82cfa39e16",
@@ -188,6 +189,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "Micah <micah.iserman@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -261,6 +263,7 @@
           "Micah <micah.iserman@gmail.com>"
         ],
         "date": [
+          "Sun Dec 6 02:11:13 2026 +0000",
           "Sun Nov 29 02:11:24 2026 +0000",
           "Sun Nov 22 02:11:22 2026 +0000",
           "Sun Nov 15 02:11:46 2026 +0000",
@@ -432,6 +435,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "rebuilds for data format info",
           "scheduled data build",
           "scheduled data build",
@@ -515,29 +519,29 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-06 02:11:11.419163",
-      "last_modified": "2026-12-06 02:11:11.419163",
+      "created": "2026-12-13 02:12:44.728142",
+      "last_modified": "2026-12-13 02:12:44.728142",
       "vintage": "2025-07-14",
-      "row_count": 30419,
+      "row_count": 30431,
       "entity_count": 56,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 30363,
+            "duplicates": 30375,
             "info": [],
-            "time_range": [131, 558],
+            "time_range": [131, 559],
             "type": "string",
             "missing": 361,
             "table": {
               "0": 131,
-              "01": 559,
+              "01": 560,
               "02": 566,
               "04": 587,
               "05": 565,
-              "06": 588,
+              "06": 589,
               "08": 588,
-              "09": 570,
+              "09": 571,
               "10": 574,
               "11": 567,
               "12": 588,
@@ -548,40 +552,40 @@
               "18": 570,
               "19": 570,
               "20": 570,
-              "21": 580,
+              "21": 581,
               "22": 569,
-              "23": 581,
+              "23": 582,
               "24": 567,
               "25": 588,
-              "26": 588,
+              "26": 589,
               "27": 573,
               "28": 557,
-              "29": 588,
+              "29": 589,
               "30": 588,
               "31": 588,
               "32": 571,
               "33": 568,
-              "34": 569,
+              "34": 570,
               "35": 570,
               "36": 588,
-              "37": 587,
+              "37": 588,
               "38": 554,
               "39": 588,
               "40": 588,
-              "41": 588,
+              "41": 589,
               "42": 583,
               "44": 569,
               "45": 587,
               "46": 566,
               "47": 588,
               "48": 588,
-              "49": 588,
+              "49": 589,
               "50": 570,
               "51": 588,
               "52": 131,
               "53": 588,
               "54": 588,
-              "55": 588,
+              "55": 589,
               "56": 560,
               "66": 195,
               "72": 131
@@ -589,9 +593,9 @@
           },
           {
             "name": "time",
-            "duplicates": 29831,
+            "duplicates": 29842,
             "info": [],
-            "time_range": [131, 558],
+            "time_range": [131, 559],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1182,12 +1186,13 @@
               "2026-11-08": 52,
               "2026-11-15": 52,
               "2026-11-22": 52,
-              "2026-11-29": 52
+              "2026-11-29": 52,
+              "2026-12-06": 12
             }
           },
           {
             "name": "epic_all_encounters",
-            "duplicates": 24493,
+            "duplicates": 24505,
             "info": {
               "full_name": "n_all_encounters",
               "measure": "n_all_encounters",
@@ -1207,7 +1212,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23345,
+            "missing": 23357,
             "mean": 34904.065592,
             "sd": 127907.45493,
             "min": 5,
@@ -1215,7 +1220,7 @@
           },
           {
             "name": "epic_covid",
-            "duplicates": 29184,
+            "duplicates": 29196,
             "info": {
               "full_name": "n_covid",
               "measure": "n_covid",
@@ -1237,7 +1242,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23345,
+            "missing": 23357,
             "mean": 464.308595,
             "sd": 2037.599899,
             "min": 5,
@@ -1245,7 +1250,7 @@
           },
           {
             "name": "epic_flu",
-            "duplicates": 29173,
+            "duplicates": 29185,
             "info": {
               "full_name": "n_flu",
               "measure": "n_flu",
@@ -1267,7 +1272,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23345,
+            "missing": 23357,
             "mean": 517.513429,
             "sd": 3609.520812,
             "min": 5,
@@ -1275,7 +1280,7 @@
           },
           {
             "name": "epic_rsv",
-            "duplicates": 29891,
+            "duplicates": 29903,
             "info": {
               "full_name": "n_rsv",
               "measure": "n_rsv",
@@ -1297,7 +1302,7 @@
             },
             "time_range": [0, 130],
             "type": "integer",
-            "missing": 23476,
+            "missing": 23488,
             "mean": 86.671756,
             "sd": 528.144274,
             "min": 5,
@@ -1305,7 +1310,7 @@
           },
           {
             "name": "gtrends_rsv_vaccine",
-            "duplicates": 22179,
+            "duplicates": 22191,
             "info": {
               "full_name": "gtrends_rsv_vaccine",
               "measure": "gtrends_rsv_vaccine",
@@ -1337,7 +1342,7 @@
             },
             "time_range": [131, 558],
             "type": "float",
-            "missing": 11647,
+            "missing": 11659,
             "mean": 94.197637,
             "sd": 172.554813,
             "min": 0,
@@ -1345,7 +1350,7 @@
           },
           {
             "name": "gtrends_naloxone",
-            "duplicates": 19928,
+            "duplicates": 19940,
             "info": {
               "full_name": "gtrends_naloxone",
               "measure": "gtrends_naloxone",
@@ -1377,7 +1382,7 @@
             },
             "time_range": [131, 558],
             "type": "float",
-            "missing": 11647,
+            "missing": 11659,
             "mean": 49.870361,
             "sd": 59.485657,
             "min": 0,
@@ -1385,7 +1390,7 @@
           },
           {
             "name": "gtrends_overdose",
-            "duplicates": 12632,
+            "duplicates": 12644,
             "info": {
               "full_name": "gtrends_overdose",
               "measure": "gtrends_overdose",
@@ -1417,7 +1422,7 @@
             },
             "time_range": [131, 558],
             "type": "float",
-            "missing": 11647,
+            "missing": 11659,
             "mean": 622.12826,
             "sd": 226.054441,
             "min": 0,
@@ -1455,17 +1460,17 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [131, 558],
+            "time_range": [131, 559],
             "type": "float",
             "missing": 11647,
-            "mean": 787.964741,
-            "sd": 1074.268892,
+            "mean": 788.038682,
+            "sd": 1073.951587,
             "min": 0,
             "max": 12136.048552
           },
           {
             "name": "wastewater_covid",
-            "duplicates": 19872,
+            "duplicates": 19884,
             "info": {
               "full_name": "wastewater_covid",
               "measure": "wastewater_covid",
@@ -1496,9 +1501,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 587],
+            "time_range": [527, 588],
             "type": "float",
-            "missing": 19443,
+            "missing": 19455,
             "mean": 5.974046,
             "sd": 5.468893,
             "min": 0.03373,
@@ -1506,7 +1511,7 @@
           },
           {
             "name": "wastewater_flua",
-            "duplicates": 26461,
+            "duplicates": 26473,
             "info": {
               "full_name": "wastewater_flua",
               "measure": "wastewater_flua",
@@ -1536,9 +1541,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 587],
+            "time_range": [527, 588],
             "type": "float",
-            "missing": 21858,
+            "missing": 21870,
             "mean": 4.112051,
             "sd": 16.495898,
             "min": 0.088399,
@@ -1546,7 +1551,7 @@
           },
           {
             "name": "wastewater_rsv",
-            "duplicates": 26379,
+            "duplicates": 26391,
             "info": {
               "full_name": "wastewater_rsv",
               "measure": "wastewater_rsv",
@@ -1576,9 +1581,9 @@
                 "file": "data.csv.gz"
               }
             },
-            "time_range": [527, 574],
+            "time_range": [527, 575],
             "type": "float",
-            "missing": 21889,
+            "missing": 21901,
             "mean": 3.895436,
             "sd": 31.085378,
             "min": 0.042245,
@@ -1728,7 +1733,7 @@
         "gtrends_rsv_vaccine": {
           "id": "gtrends_rsv_vaccine",
           "name": "gtrends_rsv_vaccine",
-          "duplicates": 26682,
+          "duplicates": 26693,
           "info": {
             "full_name": "gtrends_rsv_vaccine",
             "measure": "gtrends_rsv_vaccine",
@@ -1763,7 +1768,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 50.996737,
           "sd": 136.023904,
           "min": 0,
@@ -1772,7 +1777,7 @@
         "gtrends_naloxone": {
           "id": "gtrends_naloxone",
           "name": "gtrends_naloxone",
-          "duplicates": 20929,
+          "duplicates": 20940,
           "info": {
             "full_name": "gtrends_naloxone",
             "measure": "gtrends_naloxone",
@@ -1807,7 +1812,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 34.955498,
           "sd": 57.300156,
           "min": 0,
@@ -1816,7 +1821,7 @@
         "gtrends_overdose": {
           "id": "gtrends_overdose",
           "name": "gtrends_overdose",
-          "duplicates": 2802,
+          "duplicates": 2813,
           "info": {
             "full_name": "gtrends_overdose",
             "measure": "gtrends_overdose",
@@ -1851,7 +1856,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 636.651389,
           "sd": 278.188141,
           "min": 0,
@@ -1892,12 +1897,12 @@
           },
           "time_range": [
             0,
-            673
+            674
           ],
           "type": "float",
           "missing": 0,
-          "mean": 528.083653,
-          "sd": 870.943404,
+          "mean": 528.212218,
+          "sd": 870.836547,
           "min": 0,
           "max": 12136.048552
         },
@@ -2035,7 +2040,7 @@
           "max": 2232.014295
         }
       },
-      "sha512": "a730c6745828860b0bea88dd0680e431f34ad47c67efb008c43ccd3a7a7669115cb46d22ac2efd124a1b71085270dcdd39d8c2bb1a06d58cac07311ce3ea4251"
+      "sha512": "145bca7d0ff3b8943571894182c51a42507f5fc07a204b4c61c37deb72fb61c2098bb93b5a9dbc4b1cf76d14140256b4460defd9dd0a844964ce1be5bea6e05c"
     }
   ],
   "measure_info": {
@@ -2072,7 +2077,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-11-29",
+          "added_levels": "2026-12-06",
           "dropped_levels": []
         },
         "epic_all_encounters": {
