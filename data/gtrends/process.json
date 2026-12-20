@@ -5,11 +5,11 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-17 02:10:35",
+      "last_run": "2026-12-20 02:09:16",
       "frequency": 0,
-      "run_time": 5.776,
+      "run_time": 6.735,
       "last_status": {
-        "log": ["trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=Naloxone/part-0.parquet'", "Content type 'application/octet-stream' length 637370 bytes (622 KB)", "==================================================", "downloaded 622 KB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=overdose/part-0.parquet'", "Content type 'application/octet-stream' length 1549766 bytes (1.5 MB)", "==================================================", "downloaded 1.5 MB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=rsv/part-0.parquet'", "Content type 'application/octet-stream' length 2565304 bytes (2.4 MB)", "==================================================", "downloaded 2.4 MB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=%252Fg%252F11j30ybfx6/part-0.parquet'", "Content type 'application/octet-stream' length 497569 bytes (485 KB)", "==================================================", "downloaded 485 KB", "", "ℹ reading in existing file", "✔ reading in existing file [63ms]", "", "⠙ processing source gtrends (./data/gtrends/ingest.R)\r"],
+        "log": ["trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=Naloxone/part-0.parquet'", "Content type 'application/octet-stream' length 1011127 bytes (987 KB)", "==================================================", "downloaded 987 KB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=overdose/part-0.parquet'", "Content type 'application/octet-stream' length 1717100 bytes (1.6 MB)", "==================================================", "downloaded 1.6 MB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=rsv/part-0.parquet'", "Content type 'application/octet-stream' length 2948881 bytes (2.8 MB)", "==================================================", "downloaded 2.8 MB", "", "trying URL 'https://github.com/DISSC-yale/gtrends_collection/raw/refs/heads/main/data/term=%252Fg%252F11j30ybfx6/part-0.parquet'", "Content type 'application/octet-stream' length 755010 bytes (737 KB)", "==================================================", "downloaded 737 KB", "", "ℹ reading in existing file", "✔ reading in existing file [75ms]", "", "⠙ processing source gtrends (./data/gtrends/ingest.R)\r"],
         "success": true
       }
     }
@@ -19,13 +19,13 @@
     "data/gtrends/standard/data.csv.gz": []
   },
   "raw_state": {
-    "data/term=%2Fg%2F11j30ybfx6/part-0.parquet": "be1afb9a9c966d5669df67544f699479",
-    "data/term=Naloxone/part-0.parquet": "626b39ea14ce2d4ceb8783ea811e8bca",
-    "data/term=overdose/part-0.parquet": "ba8cf6d129af198fdbb2c77308b868ba",
-    "data/term=rsv/part-0.parquet": "348dca8086dd64540c09ce27b2d8c1c0"
+    "data/term=%2Fg%2F11j30ybfx6/part-0.parquet": "179fbf65aa5e6af9b4556f48b47eeea8",
+    "data/term=Naloxone/part-0.parquet": "62aaeaef408c1f07f45153bf226af91e",
+    "data/term=overdose/part-0.parquet": "de97f43b3e90510882da6b4684b7977e",
+    "data/term=rsv/part-0.parquet": "d50094feed7349fa0c1393b355cfbb2a"
   },
   "standard_state": {
     "./data/gtrends/measure_info.json": "e2ec3b655de754ddd1cddd44f005137c",
-    "./data/gtrends/standard/data.csv.gz": "9f17b50c2802331b2780f72d25173895"
+    "./data/gtrends/standard/data.csv.gz": "862990b94b72c1437f6a8b001def22b8"
   }
 }
